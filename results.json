@@ -1,0 +1,27 @@
+{
+  "direct_direction_orbits": {
+    "widths": [
+      2,
+      10
+    ],
+    "heights": [
+      1,
+      15
+    ],
+    "boards": 135,
+    "origin_triples": 228495
+  },
+  "exhaustive_local_distinct_heights": 93765,
+  "whole_configuration_compression": {
+    "seed": 190109012,
+    "configurations": 484,
+    "strict_height_reductions": 468,
+    "configurations_with_projection_collisions": 79,
+    "indexed_triples": 12495
+  },
+  "two_per_column_construction": {
+    "width_min": 2,
+    "width_max": 40,
+    "triples": 852800
+  }
+}
